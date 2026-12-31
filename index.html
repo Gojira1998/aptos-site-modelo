@@ -122,7 +122,7 @@ header.top .btn{padding:12px 20px;font-size:.9rem}
 .passos li{position:relative}
 .passos li::before{content:"";position:absolute;left:-41px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--ink);transition:background .3s}
 .passos li.on::before{background:var(--red)}
-.passos strong{display:block;font:800 clamp(2rem,4.5vw,3.4rem)/1 var(--head);letter-spacing:-.03em}
+.passos strong{display:block;font:800 clamp(1.8rem,3.2vw,2.7rem)/1 var(--head);letter-spacing:-.03em}
 .passos span{display:block;margin-top:8px;max-width:44ch}
 @media(min-width:960px){
  .empresas .wrap{grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center}
@@ -140,13 +140,14 @@ footer{background:var(--ink);color:#d8d4d4;padding:56px 0 0;overflow:hidden}
 footer .cols{display:grid;gap:28px}
 footer h4{font-family:var(--head);color:#fff;margin-bottom:8px}
 footer a{color:#fff}
-footer .marca{font:800 clamp(5rem,26vw,28rem)/.8 var(--head);letter-spacing:-.06em;color:var(--red);margin-top:48px;white-space:nowrap;transform:translateY(8%)}
+footer .marca{font:800 clamp(5rem,26vw,28rem)/.8 var(--head);letter-spacing:-.06em;color:var(--red);margin-top:48px;white-space:nowrap;padding-bottom:.14em}
 @media(min-width:960px){footer .cols{grid-template-columns:1.2fr 1fr 1fr 1fr}}
 .zap-fixo{position:fixed;right:16px;bottom:16px;z-index:40;opacity:0;visibility:hidden;transition:opacity .2s}.zap-fixo.on{opacity:1;visibility:visible}
 @media(min-width:960px){.zap-fixo{display:none}}
 /* estados do JS: tudo visível se o script falhar */
 .js .rv{opacity:0;transform:translateY(24px)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+p,span{text-wrap:pretty}.bairro b{font-weight:inherit;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -195,12 +196,12 @@ footer .marca{font:800 clamp(5rem,26vw,28rem)/.8 var(--head);letter-spacing:-.06
  <div class="wrap">
   <div class="head"><h2>O que a Aptos faz pela sua empresa</h2></div>
   <ul class="serv-list">
-   <li class="rv"><strong>ASO e exames ocupacionais</strong><span>Admissional, periódico, mudança de função, retorno ao trabalho e demissional.</span></li>
-   <li class="rv"><strong>PCMSO</strong><span>Programa de controle médico de saúde ocupacional feito para a realidade da sua empresa.</span></li>
+   <li class="rv"><strong>ASO e exames ocupacionais</strong><span>Admissional, periódico, mudança de riscos ocupacionais, retorno ao trabalho e demissional.</span></li>
+   <li class="rv"><strong>PCMSO</strong><span>Programa de controle médico de saúde ocupacional feito pra realidade da sua empresa.</span></li>
    <li class="rv"><strong>PGR</strong><span>Programa de gerenciamento de riscos, com o levantamento do que pode causar acidente ou doença na empresa.</span></li>
    <li class="rv"><strong>LTCAT</strong><span>Laudo das condições do ambiente de trabalho, usado pra Previdência.</span></li>
-   <li class="rv"><strong>Gestão de saúde e segurança do trabalho</strong><span>Acompanhamos prazos, documentos e exigências para sua empresa ficar em dia.</span></li>
-   <li class="rv"><strong>Treinamentos de segurança do trabalho</strong><span>Capacitação da equipe com certificado, na hora certa de renovar.</span></li>
+   <li class="rv"><strong>Gestão de saúde e segurança do trabalho</strong><span>Acompanhamos prazos, documentos e exigências pra sua empresa ficar em dia.</span></li>
+   <li class="rv"><strong>Treinamentos de segurança do trabalho</strong><span>Capacitação da equipe, com certificado.</span></li>
   </ul>
   <div class="img"><img src="img/exame.jpg" alt="Profissional de saúde atendendo um trabalhador em exame ocupacional" loading="lazy" width="1086" height="1448"></div>
  </div>
@@ -215,9 +216,9 @@ footer .marca{font:800 clamp(5rem,26vw,28rem)/.8 var(--head);letter-spacing:-.06
   </div>
   <ol class="passos">
    <div class="linha" aria-hidden="true"></div>
-   <li><strong>Agenda</strong><span>Você chama no WhatsApp, informa os funcionários e escolhemos o dia e o horário na unidade.</span></li>
-   <li><strong>Exame</strong><span>O funcionário faz o exame ocupacional com atendimento rápido.</span></li>
-   <li><strong>Laudo</strong><span>A empresa recebe o ASO e a documentação em dia, pronta para a fiscalização.</span></li>
+   <li><strong>Pedido</strong><span>Você conta no WhatsApp o que precisa e quantos funcionários tem.</span></li>
+   <li><strong>Atendimento</strong><span>A gente combina o dia do exame, da visita ou do treinamento.</span></li>
+   <li><strong>Documentos</strong><span>A empresa recebe o ASO, os laudos e os certificados do que contratou.</span></li>
   </ol>
  </div>
 </section>
@@ -227,7 +228,7 @@ footer .marca{font:800 clamp(5rem,26vw,28rem)/.8 var(--head);letter-spacing:-.06
   <div class="info">
    <h2 class="cidade"><span class="ln"><span>Sete Lagoas</span></span></h2>
    <p class="rua rv">Rua Teófilo Otoni, 426</p>
-   <p class="bairro rv">Centro, Sete Lagoas, MG, 35700-007</p>
+   <p class="bairro rv">Centro, Sete Lagoas, MG, <b>35700-007</b></p>
    <p class="hor rv">Segunda a quinta, das 7h às 18h. Sexta, das 7h às 17h.</p>
    <div class="acoes rv">
     <a class="btn mag" href="https://wa.me/5531972223899?text=Ol%C3%A1%2C%20quero%20atendimento%20da%20Aptos%20Sete%20Lagoas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg><span>Chamar no WhatsApp</span></a>
@@ -242,7 +243,7 @@ footer .marca{font:800 clamp(5rem,26vw,28rem)/.8 var(--head);letter-spacing:-.06
   <div class="info">
    <h2 class="cidade"><span class="ln"><span>Pedro Leopoldo</span></span></h2>
    <p class="rua rv">Rua Amando Filho, 19</p>
-   <p class="bairro rv">Centro, Pedro Leopoldo, MG, 33250-099</p>
+   <p class="bairro rv">Centro, Pedro Leopoldo, MG, <b>33250-099</b></p>
    <p class="hor rv">Confirme o horário pelo WhatsApp.</p>
    <div class="acoes rv">
     <a class="btn mag" href="https://wa.me/5531972223899?text=Ol%C3%A1%2C%20quero%20atendimento%20da%20Aptos%20Pedro%20Leopoldo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg><span>Chamar no WhatsApp</span></a>
@@ -257,7 +258,7 @@ footer .marca{font:800 clamp(5rem,26vw,28rem)/.8 var(--head);letter-spacing:-.06
   <div class="info">
    <h2 class="cidade"><span class="ln"><span>Matozinhos</span></span></h2>
    <p class="rua rv">Rua Augusto Jorge, 75</p>
-   <p class="bairro rv">Centro, Matozinhos, MG, 35720-000</p>
+   <p class="bairro rv">Centro, Matozinhos, MG, <b>35720-000</b></p>
    <p class="hor rv">Segunda a quinta, das 7h às 18h. Sexta, das 7h às 17h.</p>
    <div class="acoes rv">
     <a class="btn mag" href="https://wa.me/5531972223899?text=Ol%C3%A1%2C%20quero%20atendimento%20da%20Aptos%20Matozinhos." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg><span>Chamar no WhatsApp</span></a>
